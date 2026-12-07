@@ -1,5 +1,9 @@
 # Garuda Kickoff — Rooftop Soccer
 
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/wahyu516/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/wahyu516/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+
 A complete, original 6v6 soccer game that plays offline in a desktop
 browser from its own static files. You are the highlighted Garuda forward
 (blue/gold) against the Komodo (red): dribble, pass, tackle, shoot, beat
